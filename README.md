@@ -179,7 +179,7 @@ https://colab.research.google.com/
 
 ### 2. Upload the Notebook
 
-Open `verascope_colab.ipynb` in Google Colab.
+Open `verascope.ipynb` in Google Colab.
 
 ### 3. Configure GPU Runtime
 
